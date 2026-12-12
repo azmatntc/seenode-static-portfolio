@@ -14,18 +14,18 @@
 		"prepare": "svelte-kit sync || echo ''"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-static": "^4.0.0",
-		"@sveltejs/kit": "^3.0.1",
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
-		"@tailwindcss/vite": "^4.3.3",
-		"svelte": "^5.57.2",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.5.2",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@tailwindcss/vite": "^4.3.5",
+		"svelte": "^5.60.2",
 		"tailwindcss": "^4.3.3",
-		"vite": "^8.3.4"
+		"vite": "^8.4.2"
 	},
 	"dependencies": {
-		"@fontsource-variable/bricolage-grotesque": "^5.3.0",
-		"@fontsource-variable/ibm-plex-sans": "^5.3.0",
-		"@fontsource-variable/jetbrains-mono": "^5.3.0"
+		"@fontsource-variable/bricolage-grotesque": "^5.3.1",
+		"@fontsource-variable/ibm-plex-sans": "^5.3.1",
+		"@fontsource-variable/jetbrains-mono": "^5.3.1"
 	},
 	"imports": {
 		"#lib/*": "./src/lib/*"
